@@ -1,0 +1,4 @@
+requests
+pycryptodome
+googleapis-common-protos
+protobuf
